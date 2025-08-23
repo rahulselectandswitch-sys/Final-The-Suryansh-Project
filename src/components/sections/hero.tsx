@@ -60,7 +60,7 @@
             className="bg-gray-700 hover:bg-primary text-white hover:text-primary-foreground transition-transform duration-300 hover:scale-105"
           >
             <Link
-              href="https://drive.google.com/drive/u/0/folders/13-xJFPxcBD57bMMf1V20e7DBgjwOvUN8"
+              href="https://drive.google.com/drive/folders/1Wz4As0VFWOtMl3AI9ChjIEqUx061zJ6G"
               target="_blank"
               rel="noopener noreferrer"
             >
